@@ -12,7 +12,7 @@ main{max-width:1190px}header{margin-bottom:18px}header p{gap:4px 18px}.filters{d
 @media(max-width:670px){main{padding:22px 16px 44px}.tools{align-items:flex-start;flex-direction:column}.line{grid-template-columns:1fr auto;gap:4px 8px}.evidence{grid-column:1/-1;grid-row:2}.metric{grid-column:2;grid-row:1}.status{grid-column:1/-1;grid-row:3}.tablehead{display:none}.list{max-height:none}.filters{gap:3px}.filters button{padding:6px 7px}h1{font-size:29px}}
 .screen{padding:10px 0;border-block:1px solid var(--rule);font-size:14px}.screen fieldset{position:relative;margin:0;padding:6px 0 6px 88px;border:0;min-width:0}.screen legend{position:absolute;left:0;top:6px;color:var(--muted);font-size:13px}.screen fieldset div,.match{display:flex;align-items:center;flex-wrap:wrap;gap:4px 20px}.screen label{cursor:pointer;display:inline-flex;align-items:center;gap:7px}.screen input{width:15px;height:15px;margin:0;accent-color:var(--ink)}.screen .state{border-top:1px solid var(--rule);padding-top:11px;margin-top:6px}.state legend{top:11px}.match{margin:8px 0 0 88px;font-size:12px;color:var(--muted)}.match select{font:inherit;color:var(--ink);background:white;border:1px solid var(--rule);padding:4px}.match button{font-size:12px;text-decoration:underline}.screen label:hover{color:var(--blue)}@media(max-width:670px){.screen fieldset{padding-left:0}.screen legend{position:static}.screen fieldset div,.match{gap:6px 14px}.match{margin-left:0}.screen label{min-height:28px}}
 .line .financial{font-size:12px;color:var(--muted)}.line .fundamentals{margin:2px 0 6px;font-size:14px}.financial strong{color:var(--ink)}
-</style><main data-session="2026-11-27"><header><a href="https://tztzpub.github.io/">← 看板首页</a><h1>A股退市风险追踪</h1><p><span>行情 2026-11-27</span><span>核查 2026-11-30 14:30 北京时间</span></p></header>
+</style><main data-session="2026-11-27"><header><a href="https://tztzpub.github.io/">← 看板首页</a><h1>A股退市风险追踪</h1><p><span>行情 2026-11-27</span><span>核查 2026-11-30 14:33 北京时间</span></p></header>
 <p class="intro">沪深北行情名录共 5,584 只，1018 只进入观察名单。默认查看尚未戴帽、命中以下四项财务条件之一的公司。本次建立追踪基线，下一次跨日更新起标出新增提醒。</p>
 <p class="banner" id="stale" hidden>每日核查已超过 36 小时，当前显示上次成功更新的快照。</p>
 <div class="tools"><h2>财务风险观察名单</h2><input type="search" id="q" aria-label="搜索股票代码或简称" placeholder="股票代码或简称"></div>
@@ -4120,5 +4120,5 @@ form.onchange=filter;q.oninput=filter;
 document.querySelector('#clear').onclick=()=>{form.querySelectorAll('[name=risk]').forEach(e=>e.checked=false);filter()};
 form.onreset=()=>{q.value='';requestAnimationFrame(filter)};
 form.onsubmit=e=>e.preventDefault();filter();
-document.querySelector('#stale').hidden=Date.now()-Date.parse('2026-11-30T14:30:11.608892+08:00')<36*3600000;
+document.querySelector('#stale').hidden=Date.now()-Date.parse('2026-11-30T14:33:29.629755+08:00')<36*3600000;
 </script></html>
