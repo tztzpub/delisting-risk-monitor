@@ -31,7 +31,7 @@ time,.period,.ticker,.reading strong,.trend-stats b,.metric,.balance-item b,.bia
 
 .brand,.board h2,.desk-nav a[aria-current],.panel-head .reading strong{color:var(--ink)}
 .ranges button[aria-pressed=true]{background:#202426;color:white}
-</style><div class="masthead"><div class="mast-inner"><a class="brand" href="https://tztzpub.github.io/" aria-label="TZTZPUB 监控看板首页">TZTZPUB</a><a class="back" href="https://tztzpub.github.io/">看板首页</a></div></div><nav class="desk-nav" aria-label="切换看板"><div><a data-page="bias" href="/margin-balance-monitor/bias.html">市场乖离率</a><a data-page="trend" href="/margin-balance-monitor/trend.html">趋势轨道</a><a data-page="microcap" href="/margin-balance-monitor/microcap.html">微盘市值</a><a data-page="margin" href="/margin-balance-monitor/margin.html">融资融券</a><a data-page="etf" href="/margin-balance-monitor/etf.html">ETF行情</a><a data-page="risk" aria-current="page" href="/delisting-risk-monitor/">退市风险</a></div></nav><main data-session="2026-11-27"><header><h1>A股退市风险追踪</h1><p><span>行情 2026-11-27</span><span>核查 2026-11-30 15:05 北京时间</span></p></header>
+</style><div class="masthead"><div class="mast-inner"><a class="brand" href="https://tztzpub.github.io/" aria-label="TZTZPUB 监控看板首页">TZTZPUB</a><a class="back" href="https://tztzpub.github.io/">看板首页</a></div></div><nav class="desk-nav" aria-label="切换看板"><div><a data-page="bias" href="/margin-balance-monitor/bias.html">市场乖离率</a><a data-page="trend" href="/margin-balance-monitor/trend.html">趋势轨道</a><a data-page="microcap" href="/margin-balance-monitor/microcap.html">微盘趋势</a><a data-page="margin" href="/margin-balance-monitor/margin.html">融资融券</a><a data-page="etf" href="/margin-balance-monitor/etf.html">ETF行情</a><a data-page="risk" aria-current="page" href="/delisting-risk-monitor/">退市风险</a></div></nav><main data-session="2026-11-27"><header><h1>A股退市风险追踪</h1><p><span>行情 2026-11-27</span><span>核查 2026-11-30 15:09 北京时间</span></p></header>
 <p class="intro">沪深北行情名录共 5,584 只，1018 只进入观察名单。默认查看尚未戴帽、命中已勾选条件之一的公司。本次建立追踪基线，下一次跨日更新起标出新增提醒。</p>
 <p class="banner" id="stale" hidden>每日核查已超过 36 小时，当前显示上次成功更新的快照。</p>
 <div class="tools"><h2>财务风险观察名单</h2><input type="search" id="q" aria-label="搜索股票代码或简称" placeholder="股票代码或简称"></div>
@@ -4139,5 +4139,5 @@ form.onchange=filter;q.oninput=filter;
 document.querySelector('#clear').onclick=()=>{form.querySelectorAll('[name=risk]').forEach(e=>e.checked=false);filter()};
 form.onreset=()=>{q.value='';requestAnimationFrame(filter)};
 form.onsubmit=e=>e.preventDefault();filter();
-document.querySelector('#stale').hidden=Date.now()-Date.parse('2026-11-30T15:05:35.859829+08:00')<36*3600000;
+document.querySelector('#stale').hidden=Date.now()-Date.parse('2026-11-30T15:09:33.671721+08:00')<36*3600000;
 </script></html>
